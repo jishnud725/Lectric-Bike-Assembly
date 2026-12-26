@@ -16,7 +16,8 @@ MonoBehaviour:
   stepNumber: 5
   processName: Installing the Battery
   stepTitle: Unfold and Align Terminals
-  instruction: 
+  instruction: Unfold the frame and ensure the male and female battery terminals
+    align.
   referenceImage: {fileID: 0}
   cameraFocusName: Focus_BatteryTerminal
   cameraOffset: {x: 0, y: 1, z: -3}

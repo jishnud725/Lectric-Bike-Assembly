@@ -16,7 +16,8 @@ MonoBehaviour:
   stepNumber: 2
   processName: Installing the Handlebar on the Lectric XP4
   stepTitle: Align Telescopic Stem
-  instruction: 
+  instruction: Align the flat section of the handlebar with the folding stem riser,
+    then insert the telescopic stem into the riser.
   referenceImage: {fileID: 0}
   cameraFocusName: Focus_Stem
   cameraOffset: {x: 0, y: 1, z: -3}

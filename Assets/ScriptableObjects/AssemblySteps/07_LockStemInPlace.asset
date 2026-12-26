@@ -16,7 +16,7 @@ MonoBehaviour:
   stepNumber: 3
   processName: 'Installing the Handlebar on the Lectric XP4 '
   stepTitle: Lock Stem in Place
-  instruction: "\t\t\t"
+  instruction: Secure the collar lock to lock the telescopic stem in place.
   referenceImage: {fileID: 0}
   cameraFocusName: Focus_StemCollar
   cameraOffset: {x: 0, y: 0, z: -1}

@@ -16,7 +16,8 @@ MonoBehaviour:
   stepNumber: 1
   processName: Attaching the Pedals
   stepTitle: Set Up the Circuit
-  instruction: 
+  instruction: Pull the spring-loaded sleeve and insert the pedal axle while aligning
+    the spline pattern.
   referenceImage: {fileID: 0}
   cameraFocusName: Focus_Pedal
   cameraOffset: {x: 0, y: 1, z: -3}

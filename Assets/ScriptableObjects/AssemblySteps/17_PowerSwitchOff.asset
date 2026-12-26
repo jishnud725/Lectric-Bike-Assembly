@@ -16,7 +16,7 @@ MonoBehaviour:
   stepNumber: 1
   processName: Installing the Battery
   stepTitle: Power Switch OFF
-  instruction: 
+  instruction: Ensure the O/I rocker switch is OFF (O).
   referenceImage: {fileID: 0}
   cameraFocusName: Focus_PowerSwitch
   cameraOffset: {x: 0, y: 1, z: -3}

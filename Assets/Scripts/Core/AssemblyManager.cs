@@ -20,7 +20,7 @@ public class AssemblyManager : MonoBehaviour
 
     [Header("Instruction UI")]
     public TMP_Text processNameText;
-    public TMP_Text stepNumberText;
+    //public TMP_Text stepNumberText;
     public TMP_Text stepTitleText;
     public TMP_Text instructionText;
     public Image referenceImage;
@@ -308,8 +308,8 @@ public class AssemblyManager : MonoBehaviour
         if (processNameText != null)
             processNameText.text = step.processName;
 
-        if (stepNumberText != null)
-            stepNumberText.text = "Step " + step.stepNumber + " / " + steps.Count;
+        //if (stepNumberText != null)
+            //stepNumberText.text = "Step " + step.stepNumber;
 
         if (stepTitleText != null)
             stepTitleText.text = step.stepTitle;

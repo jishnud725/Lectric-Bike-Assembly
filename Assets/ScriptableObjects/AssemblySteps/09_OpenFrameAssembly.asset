@@ -16,7 +16,8 @@ MonoBehaviour:
   stepNumber: 2
   processName: Unfold the Frame
   stepTitle: Open Frame Assembly
-  instruction: 
+  instruction: Stand near the exposed battery area. Grab the front and rear ends
+    of the bicycle, lift the bike slightly, and swing it to the closed position.
   referenceImage: {fileID: 0}
   cameraFocusName: Focus_Frame
   cameraOffset: {x: 0, y: 1, z: -3}

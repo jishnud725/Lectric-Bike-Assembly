@@ -15,8 +15,9 @@ MonoBehaviour:
   processNumber: 6
   stepNumber: 1
   processName: Installing the Display
-  stepTitle: "\tDisplay Installation"
-  instruction: 
+  stepTitle: Display Installation
+  instruction: Remove the display from its box, slide it onto the center cockpit
+    mounting point, align it, and push down to secure it.
   referenceImage: {fileID: 0}
   cameraFocusName: Focus_Display
   cameraOffset: {x: 0, y: 1, z: -3}

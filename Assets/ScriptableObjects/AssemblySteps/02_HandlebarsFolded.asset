@@ -16,7 +16,7 @@ MonoBehaviour:
   stepNumber: 1
   processName: How to Unfold the Stem
   stepTitle: Handlebars Folded
-  instruction: wwwwwwwwww
+  instruction: Begin with the handlebars folded down.
   referenceImage: {fileID: 0}
   cameraFocusName: Focus_Stem
   cameraOffset: {x: 0, y: 1, z: -3}

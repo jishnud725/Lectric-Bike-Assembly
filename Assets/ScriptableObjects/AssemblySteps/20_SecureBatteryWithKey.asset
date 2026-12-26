@@ -16,7 +16,8 @@ MonoBehaviour:
   stepNumber: 4
   processName: Installing the Battery
   stepTitle: Secure Battery with Key
-  instruction: 
+  instruction: Insert the key at the key port and turn it clockwise to lock. The
+    locking pin fills the hole on the underside of the downtube.
   referenceImage: {fileID: 0}
   cameraFocusName: Focus_BatteryKey
   cameraOffset: {x: 0, y: 1, z: -3}

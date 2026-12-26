@@ -16,7 +16,7 @@ MonoBehaviour:
   stepNumber: 2
   processName: How to Unfold the Stem
   stepTitle: Stem Upright
-  instruction: qwqqqqqqq
+  instruction: Pull the handlebar stem to the upright position.
   referenceImage: {fileID: 0}
   cameraFocusName: Focus_Stem
   cameraOffset: {x: 0, y: 1, z: -3}

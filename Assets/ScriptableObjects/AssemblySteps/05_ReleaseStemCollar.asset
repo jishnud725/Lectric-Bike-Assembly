@@ -16,7 +16,7 @@ MonoBehaviour:
   stepNumber: 1
   processName: Installing the Handlebar on the Lectric XP4
   stepTitle: Release Stem Collar
-  instruction: 
+  instruction: Unlock the collar lock at the top of the handlebar stem.
   referenceImage: {fileID: 0}
   cameraFocusName: Focus_StemCollar
   cameraOffset: {x: 0, y: 1, z: -3}

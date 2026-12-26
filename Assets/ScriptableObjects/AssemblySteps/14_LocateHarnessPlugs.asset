@@ -16,7 +16,7 @@ MonoBehaviour:
   stepNumber: 2
   processName: Installing the Display
   stepTitle: Locate Harness Plugs
-  instruction: 
+  instruction: Find the green and black quick plugs in the handlebar wiring harness.
   referenceImage: {fileID: 0}
   cameraFocusName: Focus_Connectors
   cameraOffset: {x: 0, y: 1, z: -3}
