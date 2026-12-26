@@ -1,82 +1,147 @@
 
-
 using UnityEngine;
+using System.Collections.Generic;
 using DG.Tweening;
+
+[System.Serializable]
+public class CameraFocusPoint
+{
+    public string pointName;
+    public Transform pointTransform;
+}
 
 public class CameraController : MonoBehaviour
 {
-    public Camera mainCamera;
+    [Header("Camera Reference")]
+    public Transform cameraTransform;
+
+    [Header("Camera Focus Points")]
+    public List<CameraFocusPoint> focusPoints = new List<CameraFocusPoint>();
 
     private Vector3 initialPosition;
-
     private Quaternion initialRotation;
 
-    private Tween positionTween;
-
-    private Tween rotationTween;
+    private Tween moveTween;
+    private Tween rotateTween;
 
     private void Awake()
     {
-        if (mainCamera == null)
-            mainCamera = Camera.main;
+        if (cameraTransform == null && Camera.main != null)
+        {
+            cameraTransform = Camera.main.transform;
+        }
 
-        initialPosition =
-            mainCamera.transform.position;
+        if (cameraTransform != null)
+        {
+            initialPosition = cameraTransform.position;
+            initialRotation = cameraTransform.rotation;
+        }
+    }
 
-        initialRotation =
-            mainCamera.transform.rotation;
+    public Transform GetFocusPoint(string pointName)
+    {
+        foreach (CameraFocusPoint point in focusPoints)
+        {
+            if (point.pointName == pointName)
+            {
+                return point.pointTransform;
+            }
+        }
+
+        Debug.LogWarning("Camera focus point not found: " + pointName);
+
+        return null;
     }
 
     public void FocusOnStep(AssemblyStepData step)
     {
-        if (step == null || step.cameraFocus == null)
+        if (step == null)
+        {
             return;
+        }
 
-        positionTween?.Kill();
-        rotationTween?.Kill();
+        Transform target = GetFocusPoint(step.cameraFocusName);
+
+        if (target == null)
+        {
+            return;
+        }
+
+        FocusOn(
+            target,
+            step.cameraOffset,
+            step.cameraDuration,
+            step.cameraEasing
+        );
+    }
+
+    public void FocusOn(
+        Transform target,
+        Vector3 offset,
+        float duration,
+        AssemblyEase easing)
+    {
+        if (cameraTransform == null || target == null)
+        {
+            Debug.LogWarning("Camera or target is missing.");
+            return;
+        }
+
+        StopCameraAnimation();
 
         Vector3 targetPosition =
-            step.cameraFocus.position +
-            step.cameraFocus.TransformDirection(
-                step.cameraOffset
-            );
+            target.position + target.TransformDirection(offset);
 
-        Quaternion targetRotation =
-            Quaternion.LookRotation(
-                step.cameraFocus.position -
-                targetPosition
-            );
+        Vector3 direction = target.position - targetPosition;
 
-        positionTween = mainCamera.transform
-            .DOMove(targetPosition, step.cameraDuration)
-            .SetEase(GetEase(step.cameraEasing));
+        if (direction.sqrMagnitude < 0.0001f)
+        {
+            Debug.LogWarning("Camera target position is too close to focus point.");
+            return;
+        }
 
-        rotationTween = mainCamera.transform
-            .DORotateQuaternion(
-                targetRotation,
-                step.cameraDuration
-            )
-            .SetEase(GetEase(step.cameraEasing));
+        Quaternion targetRotation = Quaternion.LookRotation(direction);
+
+        Ease easeType = GetEase(easing);
+
+        moveTween = cameraTransform
+            .DOMove(targetPosition, duration)
+            .SetEase(easeType);
+
+        rotateTween = cameraTransform
+            .DORotateQuaternion(targetRotation, duration)
+            .SetEase(easeType);
     }
 
     public void ResetCamera()
     {
-        positionTween?.Kill();
-        rotationTween?.Kill();
+        if (cameraTransform == null)
+        {
+            return;
+        }
 
-        positionTween = mainCamera.transform
-            .DOMove(initialPosition, 1f)
+        StopCameraAnimation();
+
+        cameraTransform.DOMove(initialPosition, 1.5f)
             .SetEase(Ease.InOutSine);
 
-        rotationTween = mainCamera.transform
-            .DORotateQuaternion(initialRotation, 1f)
+        cameraTransform.DORotateQuaternion(initialRotation, 1.5f)
             .SetEase(Ease.InOutSine);
     }
 
-    public void StopCamera()
+    public void StopCameraAnimation()
     {
-        positionTween?.Kill();
-        rotationTween?.Kill();
+        if (moveTween != null)
+        {
+            moveTween.Kill();
+            moveTween = null;
+        }
+
+        if (rotateTween != null)
+        {
+            rotateTween.Kill();
+            rotateTween = null;
+        }
     }
 
     private Ease GetEase(AssemblyEase easing)

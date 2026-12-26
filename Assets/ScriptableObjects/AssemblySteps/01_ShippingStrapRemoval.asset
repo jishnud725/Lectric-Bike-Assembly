@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7e6e2ea220ccbd8498fd792194fa8903, type: 3}
+  m_Name: 01_ShippingStrapRemoval
+  m_EditorClassIdentifier: Assembly-CSharp::AssemblyStepData
+  processNumber: 1
+  stepNumber: 1
+  processName: Shipping Strap Removal
+  stepTitle: Remove Shipping Strap
+  instruction: Remove the protective shipping strap from the bicycle before starting
+    the assembly process.
+  referenceImage: {fileID: 0}
+  cameraFocusName: Focus_ShippingStrap
+  cameraOffset: {x: 0, y: 1, z: -3}
+  cameraDuration: 1.5
+  cameraEasing: 3
+  highlightedPartNames: []
+  motions:
+  - part: {fileID: 0}
+    animatePosition: 0
+    animateRotation: 0
+    animateScale: 0
+    targetLocalPosition: {x: 0, y: 0, z: 0}
+    targetLocalRotation: {x: 0, y: 0, z: 0}
+    targetLocalScale: {x: 0, y: 0, z: 0}
+    duration: 0
+    easing: 0
+    changeActiveState: 1
+    activeAtEnd: 0
