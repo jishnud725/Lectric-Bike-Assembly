@@ -12,15 +12,38 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7e6e2ea220ccbd8498fd792194fa8903, type: 3}
   m_Name: 21_AlignBatteryTerminals
   m_EditorClassIdentifier: Assembly-CSharp::AssemblyStepData
-  processNumber: 0
-  stepNumber: 0
-  processName: 
-  stepTitle: 
+  processNumber: 7
+  stepNumber: 5
+  processName: Installing the Battery
+  stepTitle: Unfold and Align Terminals
   instruction: 
   referenceImage: {fileID: 0}
-  cameraFocus: {fileID: 0}
+  cameraFocusName: Focus_BatteryTerminal
   cameraOffset: {x: 0, y: 1, z: -3}
   cameraDuration: 1.5
   cameraEasing: 3
-  motions: []
-  highlightedParts: []
+  highlightedPartNames:
+  - BACK_PART
+  motions:
+  - partName: BACK_PART
+    animatePosition: 0
+    animateRotation: 1
+    animateScale: 0
+    targetLocalPosition: {x: 0, y: 0, z: 0}
+    targetLocalRotation: {x: 0, y: 0, z: 0}
+    targetLocalScale: {x: 0, y: 0, z: 0}
+    duration: 1.5
+    easing: 0
+    changeActiveState: 0
+    activeAtEnd: 0
+  - partName: Frame_latch
+    animatePosition: 0
+    animateRotation: 1
+    animateScale: 0
+    targetLocalPosition: {x: 0, y: 0, z: 0}
+    targetLocalRotation: {x: 0, y: 0, z: 0}
+    targetLocalScale: {x: 0, y: 0, z: 0}
+    duration: 1.5
+    easing: 0
+    changeActiveState: 0
+    activeAtEnd: 0

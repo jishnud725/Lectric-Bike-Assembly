@@ -12,15 +12,27 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7e6e2ea220ccbd8498fd792194fa8903, type: 3}
   m_Name: 11_SetUpPedalConnection
   m_EditorClassIdentifier: Assembly-CSharp::AssemblyStepData
-  processNumber: 0
-  stepNumber: 0
-  processName: 
-  stepTitle: 
+  processNumber: 5
+  stepNumber: 1
+  processName: Attaching the Pedals
+  stepTitle: Set Up the Circuit
   instruction: 
   referenceImage: {fileID: 0}
-  cameraFocus: {fileID: 0}
+  cameraFocusName: Focus_Pedal
   cameraOffset: {x: 0, y: 1, z: -3}
   cameraDuration: 1.5
   cameraEasing: 3
-  motions: []
-  highlightedParts: []
+  highlightedPartNames:
+  - pedal_R
+  motions:
+  - partName: pedal_R
+    animatePosition: 1
+    animateRotation: 0
+    animateScale: 0
+    targetLocalPosition: {x: 0, y: 0, z: 0}
+    targetLocalRotation: {x: 0, y: 0, z: 0}
+    targetLocalScale: {x: 0, y: 0, z: 0}
+    duration: 1.5
+    easing: 0
+    changeActiveState: 0
+    activeAtEnd: 0

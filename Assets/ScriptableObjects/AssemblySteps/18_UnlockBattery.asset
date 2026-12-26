@@ -12,15 +12,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7e6e2ea220ccbd8498fd792194fa8903, type: 3}
   m_Name: 18_UnlockBattery
   m_EditorClassIdentifier: Assembly-CSharp::AssemblyStepData
-  processNumber: 0
-  stepNumber: 0
-  processName: 
-  stepTitle: 
+  processNumber: 7
+  stepNumber: 2
+  processName: Installing the Battery
+  stepTitle: Turn Key to Unlock
   instruction: 
   referenceImage: {fileID: 0}
-  cameraFocus: {fileID: 0}
+  cameraFocusName: Focus_BatteryKey
   cameraOffset: {x: 0, y: 1, z: -3}
   cameraDuration: 1.5
   cameraEasing: 3
+  highlightedPartNames: []
   motions: []
-  highlightedParts: []

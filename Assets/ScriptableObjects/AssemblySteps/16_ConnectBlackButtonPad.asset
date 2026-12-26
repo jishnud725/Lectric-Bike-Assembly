@@ -12,15 +12,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7e6e2ea220ccbd8498fd792194fa8903, type: 3}
   m_Name: 16_ConnectBlackButtonPad
   m_EditorClassIdentifier: Assembly-CSharp::AssemblyStepData
-  processNumber: 0
-  stepNumber: 0
-  processName: 
-  stepTitle: 
+  processNumber: 6
+  stepNumber: 4
+  processName: Installing the Display
+  stepTitle: Connect Button Pad
   instruction: 
   referenceImage: {fileID: 0}
-  cameraFocus: {fileID: 0}
+  cameraFocusName: Focus_Connectors
   cameraOffset: {x: 0, y: 1, z: -3}
   cameraDuration: 1.5
   cameraEasing: 3
+  highlightedPartNames:
+  - plug_black
   motions: []
-  highlightedParts: []
