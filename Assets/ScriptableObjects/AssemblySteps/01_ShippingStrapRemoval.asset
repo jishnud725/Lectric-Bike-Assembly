@@ -20,12 +20,12 @@ MonoBehaviour:
     the assembly process.
   referenceImage: {fileID: 0}
   cameraFocusName: Focus_ShippingStrap
-  cameraOffset: {x: 0, y: 1, z: -3}
+  cameraOffset: {x: 0, y: 1, z: -2}
   cameraDuration: 1.5
   cameraEasing: 3
   highlightedPartNames: []
   motions:
-  - part: {fileID: 0}
+  - partName: 
     animatePosition: 0
     animateRotation: 0
     animateScale: 0

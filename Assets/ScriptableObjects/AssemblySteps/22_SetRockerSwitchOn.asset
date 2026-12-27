@@ -18,8 +18,8 @@ MonoBehaviour:
   stepTitle: Set Rocker to ON
   instruction: Switch the O/I rocker to ON (I).
   referenceImage: {fileID: 0}
-  cameraFocusName: Focus_PowerSwitch
-  cameraOffset: {x: 0, y: 1, z: -3}
+  cameraFocusName: Focus_Frame
+  cameraOffset: {x: 0, y: 0, z: -2}
   cameraDuration: 1.5
   cameraEasing: 3
   highlightedPartNames:

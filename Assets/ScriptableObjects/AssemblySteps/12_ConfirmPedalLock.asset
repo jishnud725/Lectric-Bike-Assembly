@@ -19,7 +19,7 @@ MonoBehaviour:
   instruction: Ensure the sleeve retracts. Tug the pedals to ensure they are locked.
   referenceImage: {fileID: 0}
   cameraFocusName: Focus_Pedal
-  cameraOffset: {x: 0, y: 1, z: -3}
+  cameraOffset: {x: 0, y: 1, z: -1}
   cameraDuration: 1.5
   cameraEasing: 3
   highlightedPartNames:

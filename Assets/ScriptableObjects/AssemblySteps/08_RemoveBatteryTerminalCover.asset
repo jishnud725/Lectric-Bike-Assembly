@@ -32,7 +32,7 @@ MonoBehaviour:
     targetLocalPosition: {x: 0, y: 0, z: 0}
     targetLocalRotation: {x: 0, y: 0, z: 0}
     targetLocalScale: {x: 0, y: 0, z: 0}
-    duration: 1.5
+    duration: 3
     easing: 0
     changeActiveState: 1
     activeAtEnd: 0
