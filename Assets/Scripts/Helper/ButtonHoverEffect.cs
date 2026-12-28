@@ -21,7 +21,10 @@ public class ButtonHoverEffect : MonoBehaviour,
         originalScale = transform.localScale;
         targetScale = originalScale;
 
-        buttonText.gameObject.SetActive(false);
+        if(buttonText != null)
+        {
+            buttonText.gameObject.SetActive(false);
+        }       
     }
 
     private void Update()
@@ -39,7 +42,10 @@ public class ButtonHoverEffect : MonoBehaviour,
 
         targetScale = originalScale * scaleMultiplier;
 
-        buttonText.gameObject.SetActive(true);
+        if (buttonText != null)
+        {
+            buttonText.gameObject.SetActive(true);
+        }   
     }
 
     public void OnPointerExit(PointerEventData eventData)
@@ -48,6 +54,9 @@ public class ButtonHoverEffect : MonoBehaviour,
 
         targetScale = originalScale;
 
-        buttonText.gameObject.SetActive(false);
+        if (buttonText != null)
+        {
+            buttonText.gameObject.SetActive(false);
+        }    
     }
 }

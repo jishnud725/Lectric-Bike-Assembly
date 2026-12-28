@@ -427,6 +427,10 @@ public class AssemblyManager : MonoBehaviour
         SaveProgress();
     }
 
+    public void Quit()
+    {
+        Application.Quit();
+    }
 
     // For testing
     public void DeleteJSONSavedProgress()
